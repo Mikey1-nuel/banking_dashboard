@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Emmanuel Johnson",
+      "email": "emmanuel.johnson@example.com",
+      "accounts": [
+        {
+          "accountId": "ACC-1001",
+          "type": "Savings",
+          "balance": 250000.75,
+          "currency": "NGN"
+        },
+        {
+          "accountId": "ACC-1002",
+          "type": "Checking",
+          "balance": 125000.50,
+          "currency": "NGN"
+        }
+      ],
+      "cards": [
+        {
+          "cardId": "CARD-2001",
+          "type": "Debit",
+          "provider": "Visa",
+          "last4": "1234",
+          "expiry": "12/27"
+        },
+        {
+          "cardId": "CARD-2002",
+          "type": "Credit",
+          "provider": "Mastercard",
+          "last4": "5678",
+          "expiry": "05/28"
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "transactionId": "TX-3001",
+      "accountId": "ACC-1002",
+      "date": "2025-12-20",
+      "description": "POS Purchase - Shoprite Abuja",
+      "amount": -15000.00,
+      "currency": "NGN",
+      "status": "Completed"
+    },
+    {
+      "transactionId": "TX-3002",
+      "accountId": "ACC-1001",
+      "date": "2025-12-21",
+      "description": "Salary Credit - XYZ Ltd",
+      "amount": 200000.00,
+      "currency": "NGN",
+      "status": "Completed"
+    },
+    {
+      "transactionId": "TX-3003",
+      "accountId": "ACC-1002",
+      "date": "2025-12-22",
+      "description": "ATM Withdrawal",
+      "amount": -5000.00,
+      "currency": "NGN",
+      "status": "Completed"
+    },
+    {
+      "transactionId": "TX-3004",
+      "accountId": "ACC-1002",
+      "date": "2025-12-23",
+      "description": "Transfer to Savings",
+      "amount": -25000.00,
+      "currency": "NGN",
+      "status": "Pending"
+    }
+  ]
+}
